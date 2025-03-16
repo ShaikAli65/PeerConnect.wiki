@@ -11,7 +11,6 @@ curl -L -o pc-setup.exe https://github.com/ShaikAli65/PeerConnect/releases/lates
 pc-setup
 ```
 
-- This installs application `zip` from github and adds required path variables
 - Allow admin privileage if requested, this gives access to write program files into `C:\Program Files` directory
 - open `cmd` or `powershell` and run
 
@@ -37,7 +36,6 @@ python3 .\pc-setup.py
  mkdir -p ./PeerConnect && curl -L https://github.com/ShaikAli65/PeerConnect/releases/latest/download/peerconnect.tar.gz | tar xz -C ./PeerConnect
 ```
 
-- This gets source code from github
 - `bin` folder contains a `.sh` script that can be run to setup environment and run application
 
 ```shell

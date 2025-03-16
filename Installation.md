@@ -35,7 +35,7 @@ python3 .\pc-setup.py
 - run the following curl command
 
 ```shell
-curl -L https://github.com/ShaikAli65/PeerConnect/releases/latest/download/peerconnect.tar.gz | tar xz
+ mkdir -p ./PeerConnect && curl -L https://github.com/ShaikAli65/PeerConnect/releases/latest/download/peerconnect.tar.gz | tar xz -C ./PeerConnect
 ```
 
 - This gets source code from github
@@ -44,4 +44,5 @@ curl -L https://github.com/ShaikAli65/PeerConnect/releases/latest/download/peerc
 ```shell
 cd PeerConnect/bin
 chmod +x peerconnect.sh
+peerconnect.sh
 ```

@@ -23,6 +23,7 @@ c:\users\some\path> peerconnect.exe
 - And your are good to go.
 
 - If setup executable fails install setup file as a python script and run it
+*Used a admin privileaged cmd or powershell*
 
 ```cmd
 curl -L -o pc-setup.py https://raw.githubusercontent.com/ShaikAli65/PeerConnect/refs/heads/release/bin/setup.py

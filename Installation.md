@@ -2,9 +2,9 @@
 
 ## Windows Installation
 
-- Visit latest [release](https://github.com/ShaikAli65/PeerConnect/releases/latest/download/pc-setup.exe)
-- And download installer executable
-- if browser hesitates to download executable, then try getting from cmd line using `curl` or `wget`
+- Visit latest [release](https://github.com/ShaikAli65/PeerConnect/releases/latest)
+- And download installer executable named `setup.exe`
+- If browser hesitates to download executable, then try getting from cmd line using `curl` or `wget`
 
 ```cmd
 curl -L -o pc-setup.exe https://github.com/ShaikAli65/PeerConnect/releases/latest/download/pc-setup.exe
@@ -30,7 +30,7 @@ python3 .\pc-setup.py
 
 ## Linux Installation
 
-- run the following curl command
+- Run the following curl command
 
 ```shell
  mkdir -p ./PeerConnect && curl -L https://github.com/ShaikAli65/PeerConnect/releases/latest/download/peerconnect.tar.gz | tar xz -C ./PeerConnect

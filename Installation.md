@@ -1,4 +1,4 @@
-# Welcome to the PeerConnect wiki
+# Installation Guide
 
 ## Windows Installation
 
@@ -41,7 +41,6 @@ python3 .\pc-setup.py
 - `bin` folder contains a `.sh` script that can be run to setup environment and run application
 
 ```shell
-cd PeerConnect/bin
-chmod +x peerconnect.sh
-peerconnect.sh
+cd PeerConnect
+bin/peerconnect.sh
 ```

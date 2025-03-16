@@ -14,6 +14,7 @@ pc-setup
 - This installs application `zip` from github and adds required path variables
 - Allow admin privileage if requested, this gives access to write program files into `C:\Program Files` directory
 - open `cmd` or `powershell` and run
+- open `cmd` or `powershell` and run
 
 ```cmd
 c:\users\some\path> peerconnect.exe

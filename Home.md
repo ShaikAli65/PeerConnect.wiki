@@ -1,6 +1,6 @@
 # Welcome to the PeerConnect wiki
 
-- Find the installation guide towards the right sidebar
+- Find the installation guide here [[Installation]]
 
 PeerConnect is a peer-to-peer (P2P) data transfer and messaging application designed to work efficiently in local networks.
 

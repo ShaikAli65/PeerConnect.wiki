@@ -40,3 +40,7 @@ This repository doesn't provide a solution to that situation but If we are able 
 to bluetooth and form a growing network graph, we can be able to relay messages to long distances without any internet.
 
 There are many other applications that solve these problems on a production scale, but is this for the love of the computer networking game ;).
+
+You can find a lot of programming methods, concepts and my thought process went through in 
+writing this code in this wiki.
+
